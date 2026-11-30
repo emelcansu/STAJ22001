@@ -1,0 +1,333 @@
+.operation-history-page {
+    width: 100%;
+    color: #0b2d4d;
+}
+
+.operation-history-topbar {
+    margin-bottom: 26px;
+}
+
+.operation-history-topbar h1,
+.operation-history-panel h2,
+.operation-history-modal h2,
+.operation-history-timeline h3 {
+    margin: 0;
+    color: #082b4b;
+}
+
+.operation-history-topbar h1 {
+    font-size: 36px;
+}
+
+.operation-history-topbar p,
+.operation-history-panel-header p,
+.operation-history-modal-heading p {
+    margin: 6px 0 0;
+    color: #728096;
+}
+
+.operation-history-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 26px;
+}
+
+.operation-history-stat {
+    padding: 22px 26px;
+    border-left: 5px solid #1971b8;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 8px 22px rgba(20, 54, 86, .07);
+}
+
+.operation-history-stat span {
+    color: #687991;
+}
+
+.operation-history-stat strong {
+    display: block;
+    margin-top: 9px;
+    font-size: 30px;
+}
+
+.operation-history-stat.completed { border-left-color: #22935e; }
+.operation-history-stat.rejected { border-left-color: #cf3f3f; }
+.operation-history-stat.canceled { border-left-color: #7b8794; }
+.operation-history-stat.decisions { border-left-color: #7a55b5; }
+
+.operation-history-panel {
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(20, 54, 86, .08);
+}
+
+.operation-history-panel-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 22px;
+    padding: 24px 28px;
+    border-bottom: 1px solid #e6edf4;
+}
+
+.operation-history-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 9px;
+}
+
+.operation-history-filters input,
+.operation-history-filters select,
+.operation-history-filters button {
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 8px 11px;
+    border: 1px solid #cbd6e2;
+    border-radius: 8px;
+    background: #fff;
+    color: #173b5b;
+    font: inherit;
+}
+
+.operation-history-filters input {
+    width: 275px;
+}
+
+.operation-history-filters button,
+.operation-history-detail-button,
+.operation-history-modal-heading button {
+    cursor: pointer;
+}
+
+.operation-history-filters button:hover {
+    background: #edf4fa;
+}
+
+.operation-history-message {
+    padding: 42px 24px;
+    color: #687991;
+    text-align: center;
+}
+
+.operation-history-message.error,
+.operation-history-inline-error {
+    color: #c02727;
+}
+
+.operation-history-table-wrapper {
+    overflow-x: auto;
+}
+
+.operation-history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.operation-history-table th,
+.operation-history-table td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #edf1f5;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.operation-history-table th {
+    background: #f5f8fb;
+    color: #55708b;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.operation-history-table tbody tr:hover {
+    background: #f9fbfd;
+}
+
+.operation-history-note {
+    max-width: 280px;
+    color: #4b6175;
+}
+
+.operation-history-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.operation-history-status.completed {
+    background: #dff5e9;
+    color: #137848;
+}
+
+.operation-history-status.rejected {
+    background: #ffebeb;
+    color: #bd2c2c;
+}
+
+.operation-history-status.canceled {
+    background: #edf0f3;
+    color: #596571;
+}
+
+.operation-history-decision {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.operation-history-decision.approved {
+    background: #dff5e9;
+    color: #137848;
+}
+
+.operation-history-decision.rejected {
+    background: #ffebeb;
+    color: #bd2c2c;
+}
+
+.operation-decision-history-panel {
+    margin-top: 24px;
+}
+
+.operation-history-detail-button {
+    padding: 8px 13px;
+    border: 0;
+    border-radius: 8px;
+    background: #e4f0ff;
+    color: #1762a1;
+    font-weight: 700;
+}
+
+.operation-history-backdrop {
+    position: fixed;
+    z-index: 1100;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgba(5, 24, 42, .55);
+}
+
+.operation-history-modal {
+    width: min(760px, 100%);
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    padding: 26px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 22px 60px rgba(0, 0, 0, .25);
+}
+
+.operation-history-modal-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.operation-history-modal-heading button {
+    width: 38px;
+    height: 38px;
+    border: 0;
+    border-radius: 9px;
+    background: #edf2f7;
+    color: #304b64;
+    font-size: 25px;
+}
+
+.operation-history-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.operation-history-summary div,
+.operation-history-description {
+    padding: 14px;
+    border: 1px solid #e1e8ef;
+    border-radius: 9px;
+    background: #f8fafc;
+}
+
+.operation-history-summary span,
+.operation-history-description span {
+    display: block;
+    margin-bottom: 5px;
+    color: #718196;
+    font-size: 13px;
+}
+
+.operation-history-description p {
+    margin: 0;
+    color: #24435e;
+}
+
+.operation-history-timeline {
+    margin-top: 22px;
+}
+
+.operation-history-timeline h3 {
+    margin-bottom: 13px;
+}
+
+.operation-history-timeline-item {
+    margin-bottom: 10px;
+    padding: 14px 16px;
+    border-left: 4px solid #1971b8;
+    border-radius: 8px;
+    background: #f5f8fb;
+}
+
+.operation-history-timeline-item div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.operation-history-timeline-item span {
+    color: #728096;
+    font-size: 13px;
+}
+
+.operation-history-timeline-item p {
+    margin: 8px 0 0;
+    color: #3f5870;
+}
+
+@media (max-width: 1100px) {
+    .operation-history-panel-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .operation-history-filters {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 760px) {
+    .operation-history-stats,
+    .operation-history-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .operation-history-filters {
+        flex-direction: column;
+    }
+
+    .operation-history-filters input,
+    .operation-history-filters select,
+    .operation-history-filters button {
+        width: 100%;
+    }
+}
